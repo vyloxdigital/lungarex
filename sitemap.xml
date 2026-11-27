@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://lungarex.vercel.app/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-hero.webp</image:loc>
+      <image:title>Lungarex advanced lung support formula, 30 capsules</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-2-bottles-guarantee.webp</image:loc>
+      <image:title>Lungarex two-bottle pack with the 60-day money-back guarantee</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-3-bottles-guarantee.webp</image:loc>
+      <image:title>Lungarex three-bottle pack with the 60-day money-back guarantee</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-6-bottles-guarantee.webp</image:loc>
+      <image:title>Lungarex six-bottle pack with the 60-day money-back guarantee</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-guarantee.webp</image:loc>
+      <image:title>The Lungarex 60-day money-back guarantee seal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-bonus-1.webp</image:loc>
+      <image:title>The Ageless Brain and Body Protocol, free guide with Lungarex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-bonus-2.webp</image:loc>
+      <image:title>Forgotten Tonics From Your Kitchen, free guide with Lungarex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-bonus-3.webp</image:loc>
+      <image:title>Forgotten Remedies From Your Backyard, free guide with Lungarex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-review-1.webp</image:loc>
+      <image:title>Lungarex customer story from Pittsburgh, Pennsylvania</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-review-2.webp</image:loc>
+      <image:title>Lungarex customer story from Denver, Colorado</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lungarex.vercel.app/images/lungarex-review-3.webp</image:loc>
+      <image:title>Lungarex customer story from Charlotte, North Carolina</image:title>
+    </image:image>
+  </url>
+</urlset>

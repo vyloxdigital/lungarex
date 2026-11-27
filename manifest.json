@@ -1,0 +1,12 @@
+{
+  "name": "Lungarex — Advanced Lung Support Formula",
+  "short_name": "Lungarex",
+  "description": "What is in Lungarex, how to take it, what it costs and how the money-back promise works, in plain English.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fcfdfe",
+  "theme_color": "#12283f",
+  "icons": [
+    { "src": "/images/favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
